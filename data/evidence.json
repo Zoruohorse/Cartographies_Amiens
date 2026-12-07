@@ -1390,5 +1390,215 @@
     "location": "Amiens(1).xlsx — synthèse documentée",
     "verification": "text_in_uploaded_xlsx_or_existing_primary",
     "qualification_strategy": "differential_20261110"
+  },
+  {
+    "id": "evidence_amiens_20261207_actu",
+    "type": "documented_summary",
+    "text": "L'article rapporte deux recours contre la DUP de la ligne et celle du poste de Beauchamps par Stop THT 76-80 et des co-requérants (11 associations, 18 riverains et Millebosc selon l'article). Sylvain Finet critique le bilan coûts-avantages et les impacts sur la forêt, la biodiversité, le tourisme et l'agriculture ; il évoque une divergence d'horizon EPR2 (2035/2038), encourage le refus de conventions et envisage une mobilisation de terrain si rejet des recours. L'acte de saisine propre au poste n'a pas été retrouvé.",
+    "source_id": "source_amiens_20261207_actu",
+    "source_ids": [
+      "source_amiens_20261207_actu"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-11-08",
+    "accessed_at": null,
+    "location": "Article, avis ou ordonnance identifié",
+    "verification": "texte_xlsx_date_publication_corroboree_profil_auteur_page_editeur_inaccessible",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_cp",
+    "type": "documented_summary",
+    "text": "Les deux lignes reprennent le même article. Le 8 novembre, environ 140 à 150 personnes défilent au Bosquel contre le projet de data center SoftBank/Sesterce, avec présence de Stop THT 76-80 représenté par Sylvain Finet, PATAT, Jean-Marie Desachy et Thomas Hutin. Finet relie dans son discours la demande électrique des data centers à la ligne contestée ; pas de lien de raccordement contractuel démontré. L'article présente une convergence ponctuelle des luttes, sans coalition structurée ni opposition autonome de tous les participants à la ligne.",
+    "source_id": "source_amiens_20261207_cp",
+    "source_ids": [
+      "source_amiens_20261207_cp"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-11-08",
+    "accessed_at": null,
+    "location": "Article, avis ou ordonnance identifié",
+    "verification": "texte_xlsx_lignes_3_et_4_page_editeur_inaccessible",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_ta4120",
+    "type": "documented_summary",
+    "text": "Requête enregistrée le 7 août 2026 contre la DUP ministérielle du 8 juin, déposée par Stop THT 76-80, Millebosc, dix autres associations, exploitations et personnes physiques. Ordonnance du 27 août transmettant le dossier à la présidente de la section du contentieux du Conseil d’État pour attribution à la juridiction compétente ; aucun jugement au fond ni suspension prononcés par cette ordonnance. Stop THT est représentant unique des requérants.",
+    "source_id": "source_amiens_20261207_ta4120",
+    "source_ids": [
+      "source_amiens_20261207_ta4120"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-08-27",
+    "accessed_at": "2026-12-07",
+    "location": "Article, avis ou ordonnance identifié",
+    "verification": "texte_integral_reproduction_juridique_consultee",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_ta4119",
+    "type": "documented_summary",
+    "text": "Requête distincte enregistrée le 7 août par SARL du Lieu Dieu, GFR du Lieu Dieu et SCI Math Immo, représentés par Me Ricbourg, contre la DUP de la ligne ou subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Transmission au Conseil d'État le 27 août pour attribution de compétence ; pas de jugement au fond.",
+    "source_id": "source_amiens_20261207_ta4119",
+    "source_ids": [
+      "source_amiens_20261207_ta4119"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-08-27",
+    "accessed_at": "2026-12-07",
+    "location": "Article, avis ou ordonnance identifié",
+    "verification": "texte_integral_reproduction_juridique_consultee",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_dup",
+    "type": "documented_summary",
+    "text": "La liste administrative indexée indique deux DUP préfectorales distinctes du 1er juillet 2026 : poste RTE Dosset 400/90 kV et poste Enedis Bresle 90/20 kV, avec mise en compatibilité du PLU de Beauchamps. Le recours contre Dosset est rapporté par Actu.fr, non contre Bresle.",
+    "source_id": "source_amiens_20261207_dup",
+    "source_ids": [
+      "source_amiens_20261207_dup"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-07-01",
+    "accessed_at": "2026-12-07",
+    "location": "Article, avis ou ordonnance identifié",
+    "verification": "texte_indexe_officiel_page_ouverture_indisponible",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_dosset",
+    "type": "documented_summary",
+    "text": "Avis daté du 1er juillet 2026 confirmant l'arrêté préfectoral de DUP du poste RTE Dosset 400/90 kV à Beauchamps et la mise en compatibilité du PLU. Distinct de la DUP de la ligne et du poste Enedis Bresle.",
+    "source_id": "source_amiens_20261207_dosset",
+    "source_ids": [
+      "source_amiens_20261207_dosset"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-07-01",
+    "accessed_at": "2026-12-07",
+    "location": "Article, avis ou ordonnance identifié",
+    "verification": "texte_avis_public_indexe",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_rte",
+    "type": "documented_summary",
+    "text": "RTE annonce le 1er août l'obtention des DUP du programme de renforcement, dont celle de la ligne et du poste Dosset. Ces actes n'équivalent pas à une autorisation environnementale ni à des travaux réalisés.",
+    "source_id": "source_amiens_20261207_rte",
+    "source_ids": [
+      "source_amiens_20261207_rte"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-08-01",
+    "accessed_at": "2026-12-07",
+    "location": "Article, avis ou ordonnance identifié",
+    "verification": "texte_indexe_rte_page_ouverture_indisponible",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_assocs",
+    "type": "documented_summary",
+    "text": "Les dix co-requérants associatifs nommés outre Stop THT : AVES France, Belle Normandie environnement, Les Amis de la Terre Normandie, GNSA, ANB, APECPY, Sans offshore à l’horizon, ASPI, SCOPA, Urgences Patrimoine ; la commune de Millebosc est également requérante. Actu.fr emploie Les Amis de la Terre Rouen ; le nom de la décision est retenu sans présumer une autre entité.",
+    "source_id": "source_amiens_20261207_ta4120",
+    "source_ids": [
+      "source_amiens_20261207_ta4120"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-08-27",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "judicial_decision",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_agri",
+    "type": "documented_summary",
+    "text": "EARL Massy, EARL l’Orée du bois et SCEA MC2G figurent parmi les requérants du dossier 2604120. L'EI et les personnes physiques partiellement anonymisées ne sont pas identifiées ; aucun rapprochement nominatif avec les Massy déjà présents n'est inféré.",
+    "source_id": "source_amiens_20261207_ta4120",
+    "source_ids": [
+      "source_amiens_20261207_ta4120"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-08-27",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "judicial_decision",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_counsel",
+    "type": "documented_summary",
+    "text": "La requête 2604120 est présentée par Me Catry et Me Cottet-Emard ; la représentation juridique ne constitue pas un positionnement personnel. La page Doctrine précise Théodore Catry et Benjamin Cottet-Emard (https://www.doctrine.fr/d/TA/Amiens/2026/TAF85B5B38968543E7FC49).",
+    "source_id": "source_amiens_20261207_ta4120",
+    "source_ids": [
+      "source_amiens_20261207_ta4120"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-08-27",
+    "accessed_at": "2026-12-07",
+    "location": "Passage thématique qualifié",
+    "verification": "judicial_decision",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_energy",
+    "type": "documented_summary",
+    "text": "Sylvain Finet conteste les projections de besoin et oppose l'horizon 2035 évoqué selon lui par RTE à l'horizon EDF 2038 pour les EPR2. RTE motive la liaison par une saturation anticipée de l'axe à partir de 2035, la hausse des flux liée à la production nucléaire et éolienne et l'électrification des usages. L'horizon de saturation ne se confond pas avec la mise en service des EPR2.",
+    "source_id": "source_amiens_20261207_actu",
+    "source_ids": [
+      "source_amiens_20261207_actu"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-11-08",
+    "accessed_at": null,
+    "location": "Passage thématique qualifié",
+    "verification": "press_article",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_forest",
+    "type": "documented_summary",
+    "text": "L'article rapporte les craintes de fragmentation forestière et d'impacts sur espèces protégées, paysage, tourisme et agriculture, les réponses de RTE sur l'enfouissement et démontage d'ouvrages, et la critique de leur suffisance par Stop THT. Le poste projeté est donné pour environ dix hectares par la presse ; pas d'impact constaté.",
+    "source_id": "source_amiens_20261207_actu",
+    "source_ids": [
+      "source_amiens_20261207_actu"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-11-08",
+    "accessed_at": null,
+    "location": "Passage thématique qualifié",
+    "verification": "press_article",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_mobil",
+    "type": "documented_summary",
+    "text": "Sylvain Finet incite les riverains à refuser les autorisations de passage ou d'abattage et envisage des mobilisations de terrain si les recours échouent et que les travaux démarrent. Déclaration conditionnelle ; aucune action de terrain nouvelle sur le tracé ni expropriation prononcée n'est établie.",
+    "source_id": "source_amiens_20261207_actu",
+    "source_ids": [
+      "source_amiens_20261207_actu"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-11-08",
+    "accessed_at": null,
+    "location": "Passage thématique qualifié",
+    "verification": "press_article",
+    "qualification_strategy": "update_20261207"
+  },
+  {
+    "id": "evidence_amiens_20261207_bosquel",
+    "type": "documented_summary",
+    "text": "APROB2V organise la mobilisation contre le data center du Bosquel, avec Camille Ego et Frédéric Jeanneau ; Stéphanie Collonvillé témoigne des effets de l'IA sur son métier de traductrice. PATAT, Jean-Marie Desachy et Thomas Hutin sont cités comme présents ; leur position propre sur le tracé Amiens–Petit-Caux n'est pas documentée. Les Écureuils sont évoqués comme réseau militant de Stop THT, sans présence au Bosquel ou action directe contre la ligne établie.",
+    "source_id": "source_amiens_20261207_cp",
+    "source_ids": [
+      "source_amiens_20261207_cp"
+    ],
+    "source_status": "qualified",
+    "published_at": "2026-11-08",
+    "accessed_at": null,
+    "location": "Passage thématique qualifié",
+    "verification": "press_article",
+    "qualification_strategy": "update_20261207"
   }
 ]

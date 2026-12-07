@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-10",
-  "intro": "Les critiques documentées portent sur le tracé forestier et ses effets paysagers, les droits des riverains et les compensations agricoles. Le soutien des organisations professionnelles à une juste indemnisation ne vaut pas refus de l'infrastructure. Les positions sont des propos attribués et les impacts ne sont pas présumés réalisés.",
+  "updated_at": "2026-12-07",
+  "intro": "Les critiques portent sur la traversée forestière, la justification énergétique et les compensations agricoles. Les requêtes contre la DUP de la ligne sont désormais documentées ; un recours distinct sur Dosset est rapporté. La participation au Bosquel témoigne d'une convergence ponctuelle, sans attribuer automatiquement aux acteurs des autres luttes une opposition au tracé.",
   "grievances_note": "Les dix thèmes d'origine sont conservés puis complétés par trois fiches précisant les conventions, les indemnisations et le contentieux.",
-  "grievances_count": 13,
+  "grievances_count": 15,
   "grievances_scope": "local opposition, agricultural concern, regulatory procedure",
   "grievances_source_policy": "Liens directs vers les documents cités ; les critiques historiques et estimations restent attribuées.",
   "griefs": [
@@ -95,14 +95,16 @@
     },
     {
       "id": "amiens_grief_008",
-      "title": "⚡ Justification contestée",
-      "text": "Certains opposants contestent les besoins avancés pour justifier l’infrastructure.",
+      "title": "⚡ Justification énergétique contestée",
+      "text": "Stop THT critique le bilan coûts-avantages, les prévisions de consommation et les hypothèses EPR2 ; RTE anticipe une saturation de l'axe à partir de 2035 liée aux flux électriques interrégionaux.",
       "evidence_ids": [
         "evidence_0001",
         "evidence_0003",
-        "evidence_0019"
+        "evidence_0019",
+        "evidence_amiens_20261207_energy",
+        "evidence_amiens_20261207_cp"
       ],
-      "qualification": "L'insuffisance des barèmes est une appréciation du monde agricole ; le montant et les conditions définitifs restent à confirmer.",
+      "qualification": "Les dates 2035 et 2038 invoquées dans la presse ne sont pas des échéances équivalentes ; ne pas déduire une absence de besoin de la ligne ni un raccordement spécifique au Bosquel.",
       "scope": "agricultural_compensation",
       "position_not_inferred": true
     },
@@ -159,16 +161,42 @@
     },
     {
       "id": "amiens_grief_013",
-      "title": "⚖️ Recours envisagés et procédures après DUP",
-      "text": "STOP THT 76-80 annonce envisager des démarches juridiques contre des autorisations qu'il conteste. La ligne principale a reçu une DUP ministérielle le 8 juin 2026 ; la participation relative aux autorisations environnementales relève d'une phase distincte.",
-      "qualification": "Une intention de recours ne prouve ni son dépôt ni son issue. L'enquête de septembre 2025 est achevée et ne doit pas être présentée comme ouverte en 2026.",
+      "title": "⚖️ Recours déposés contre la DUP de la ligne et recours Dosset rapporté",
+      "text": "Le TA d'Amiens documente deux requêtes du 7 août contre la DUP de la ligne, transférées le 27 août au Conseil d'État pour attribution de juridiction. La presse signale également un recours contre le poste de Dosset.",
+      "qualification": "Les ordonnances ne tranchent pas le fond ; aucun acte du recours Dosset ni suspension/annulation retrouvé.",
       "evidence_ids": [
         "evidence_amiens1_020",
         "evidence_amiens1_022",
         "evidence_amiens1_025",
-        "evidence_amiens1_026"
+        "evidence_amiens1_026",
+        "evidence_amiens_20261207_ta4120",
+        "evidence_amiens_20261207_ta4119",
+        "evidence_amiens_20261207_actu",
+        "evidence_amiens_20261207_dup"
       ],
       "scope": "legal_procedure",
+      "position_not_inferred": true
+    },
+    {
+      "id": "amiens_griefs_20261207_tourisme",
+      "title": "🌳 Biodiversité, paysage et économie touristique",
+      "text": "Sylvain Finet critique les impacts potentiels de la traversée de la forêt d'Eu sur les espèces, le paysage, les activités touristiques et agricoles ; il conteste la suffisance des compensations.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_forest"
+      ],
+      "qualification": "Craintes et argumentaire attribués, pas de préjudice économique mesuré.",
+      "scope": "documented_context",
+      "position_not_inferred": true
+    },
+    {
+      "id": "amiens_griefs_20261207_convergence",
+      "title": "🤝 Convergence des contestations au Bosquel",
+      "text": "Stop THT participe à une manifestation contre le projet de data center le 8 novembre. Finet relie dans son discours les infrastructures numériques et la justification du renforcement électrique.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_cp"
+      ],
+      "qualification": "La convergence ponctuelle ne prouve ni coalition durable ni raccordement contractuel du campus à cette ligne.",
+      "scope": "documented_context",
       "position_not_inferred": true
     }
   ],
@@ -211,10 +239,13 @@
     {
       "id": "amiens_watch_005",
       "title": "DUP et autorisations distinctes",
-      "text": "Statut réglementaire actualisé : avis favorable de la commission d’enquête du 30 octobre 2025, puis DUP de la liaison RTE par arrêté ministériel du 8 juin 2026 (JORF du 11 juin). Les autorisations environnementales distinctes restent à vérifier. Sources : arrêté du 8 juin 2026 et rapport de la commission d’enquête.",
+      "text": "DUP de la ligne le 8 juin, DUP des postes Dosset et Bresle le 1er juillet. Les actes sont distincts et ne remplacent pas les autorisations environnementales. Le contentieux ne vaut pas suspension automatique.",
       "evidence_ids": [
         "evidence_amiens1_025",
-        "evidence_amiens1_026"
+        "evidence_amiens1_026",
+        "evidence_amiens_20261207_dup",
+        "evidence_amiens_20261207_dosset",
+        "evidence_amiens_20261207_ta4120"
       ]
     },
     {
@@ -269,20 +300,24 @@
     },
     {
       "id": "amiens_watch_012",
-      "title": "Conseil d'État et éventuel contentieux",
-      "text": "Une intention de recours exprimée en juin 2026 ne permet pas d'affirmer qu'une action a été déposée, qu'une DUP a été suspendue ou que la juridiction a tranché.",
+      "title": "Conseil d’État : attribution de juridiction et suites des recours",
+      "text": "Les deux requêtes contre la DUP de la ligne sont établies par les ordonnances 2604120 et 2604119. Le Conseil d'État est saisi pour attribution de juridiction, pas nécessairement pour statuer au fond. Le recours contre Dosset est rapporté mais son numéro et sa date de dépôt restent à obtenir.",
       "evidence_ids": [
         "evidence_amiens1_020",
-        "evidence_amiens1_025"
+        "evidence_amiens1_025",
+        "evidence_amiens_20261207_ta4120",
+        "evidence_amiens_20261207_ta4119",
+        "evidence_amiens_20261207_actu"
       ]
     },
     {
       "id": "amiens_watch_013",
-      "title": "Accords amiables / servitudes",
-      "text": "L'absence de signature de certains riverains n'interdit pas en soi la poursuite des procédures ; distinguer offres d'indemnisation, convention de passage et servitude juridiquement constituée.",
+      "title": "Accords amiables / servitudes et mobilisation conditionnelle",
+      "text": "Sylvain Finet appelle les riverains à refuser des autorisations de passage et d'abattage. Il envisage des actions de terrain si les recours échouent. Un refus ne prouve ni blocage juridique de la DUP ni expropriation effective ; distinguer servitude et expropriation.",
       "evidence_ids": [
         "evidence_amiens1_021",
-        "evidence_amiens1_022"
+        "evidence_amiens1_022",
+        "evidence_amiens_20261207_mobil"
       ]
     },
     {
@@ -321,14 +356,41 @@
     },
     {
       "id": "amiens_watch_018",
-      "title": "Soutiens associatifs déclarés par STOP THT",
-      "text": "Cinq organisations sont citées comme soutiens du collectif. Leur inclusion ne prouve pas chacune un avis écrit autonome ni un recours ou une prise de position propre.",
+      "title": "Soutiens associatifs et co-requérants distincts",
+      "text": "GNSA et neuf autres associations sont nommés comme co-requérants avec Stop THT dans 2604120. Les quatre autres organisations historiquement citées comme soutiens ne sont pas identifiées comme requérantes dans cette ordonnance.",
       "evidence_ids": [
         "evidence_amiens1_011",
         "evidence_amiens1_012",
         "evidence_amiens1_013",
         "evidence_amiens1_014",
-        "evidence_amiens1_015"
+        "evidence_amiens1_015",
+        "evidence_amiens_20261207_assocs"
+      ]
+    },
+    {
+      "id": "amiens_vigilance_20261207_bosquel",
+      "title": "Convergence des luttes et périmètre des acteurs",
+      "text": "APROB2V, PATAT, opposants aux éoliennes et élu régional sont cités au Bosquel. Ils restent contextuels, sans position propre attribuée sur la ligne. Les Écureuils sont mentionnés comme réseau militant sans présence ou action propre établie.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_bosquel"
+      ]
+    },
+    {
+      "id": "amiens_vigilance_20261207_lieu",
+      "title": "Dossier du Lieu Dieu distinct de la requête collective",
+      "text": "La SARL du Lieu Dieu, le GFR du Lieu Dieu et la SCI Math Immo contestent la DUP ou le scénario 2 au domaine ; ne pas les confondre avec les requérants du dossier 2604120.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_ta4119"
+      ]
+    },
+    {
+      "id": "amiens_vigilance_20261207_dosset",
+      "title": "Dosset et Bresle : périmètres contentieux",
+      "text": "Le poste Dosset 400/90 kV RTE est cité dans un recours rapporté par la presse ; Bresle 90/20 kV Enedis n'est pas identifié comme objet de ce recours.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_actu",
+        "evidence_amiens_20261207_dup",
+        "evidence_amiens_20261207_dosset"
       ]
     }
   ],
@@ -356,7 +418,14 @@
     "source_0028",
     "source_0029",
     "source_amiens1_001",
-    "source_amiens1_002"
+    "source_amiens1_002",
+    "source_amiens_20261207_actu",
+    "source_amiens_20261207_cp",
+    "source_amiens_20261207_ta4120",
+    "source_amiens_20261207_ta4119",
+    "source_amiens_20261207_dup",
+    "source_amiens_20261207_dosset",
+    "source_amiens_20261207_rte"
   ],
   "method": "Les articles transmis sont lus ligne par ligne. Publication et date de collecte sont séparées ; des nouvelles dépêches reprenant un article de 2025 ne deviennent pas des jalons de 2026. Un soutien politique, une fonction administrative et une opposition locale sont des catégories différentes."
 }

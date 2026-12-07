@@ -2,8 +2,8 @@
   "id": "project_amiens_petit_caux",
   "title": "Cartographie interactive — Ligne THT Amiens – Petit-Caux",
   "subtitle": "Projet de liaison 400 kV entre Argœuves (Amiens) et Navarre (Petit-Caux), déclaré d’utilité publique en juin 2026 ; enjeux d’acceptabilité, agriculture, forêt d’Eu, EPR2 et raccordements.",
-  "last_updated": "2026-11-10",
-  "data_notice": "Référentiel consolidé au 10 novembre 2026 à partir des 17 ressources d’Amiens(1).xlsx. La DUP de la ligne principale est acquise depuis le 8 juin 2026 (publication 11 juin), mais ni sa construction ni l’autorisation environnementale ne sont confondues avec elle. Les organisations agricoles demandent une indemnisation, sans opposition générale systématique. Les associations de soutien à STOP THT et les simples participants sont distingués des opposants expressément documentés.",
+  "last_updated": "2026-12-07",
+  "data_notice": "Actualisé le 7 décembre 2026 : trois ressources Excel dont deux reprises du même article, cinq références publiques complémentaires. Deux requêtes contre la DUP de la ligne confirmées par les ordonnances du 27 août ; recours Dosset rapporté par la presse sans acte retrouvé. Acteurs du Bosquel classés contextuels, aucune opposition au tracé inférée. Les articles éditeurs n'ont pas pu être ouverts directement ; textes du classeur exploités.",
   "griefs": [
     {
       "title": "🌲 Déforestation et biodiversité",
@@ -90,17 +90,21 @@
       ]
     },
     {
-      "title": "⚡ Justification contestée",
-      "text": "Certains opposants contestent les besoins avancés pour justifier l’infrastructure.",
+      "title": "⚡ Justification énergétique contestée",
+      "text": "Stop THT critique le bilan coûts-avantages, les prévisions de consommation et les hypothèses EPR2 ; RTE anticipe une saturation de l'axe à partir de 2035 liée aux flux électriques interrégionaux.",
       "evidence_ids": [
         "evidence_0001",
         "evidence_0003",
-        "evidence_0019"
+        "evidence_0019",
+        "evidence_amiens_20261207_energy",
+        "evidence_amiens_20261207_cp"
       ],
       "source_ids": [
         "source_0008",
         "source_0009",
-        "source_0018"
+        "source_0018",
+        "source_amiens_20261207_actu",
+        "source_amiens_20261207_cp"
       ]
     },
     {
@@ -127,6 +131,74 @@
         "source_0011",
         "source_0009"
       ]
+    },
+    {
+      "title": "🌳 Refus de conventions de passage et risque de servitudes",
+      "text": "Francine et José Adam rapportent avoir refusé une convention de passage sur leur propriété près de Touffreville-sur-Eu ; RTE rappelle que des servitudes peuvent être instituées après DUP en l'absence d'accord amiable.",
+      "evidence_ids": [
+        "evidence_amiens1_021",
+        "evidence_amiens1_022"
+      ],
+      "source_ids": [
+        "source_0010"
+      ]
+    },
+    {
+      "title": "🚜 Perte de chance agricole, indemnité au pylône et PAP",
+      "text": "Les FDSEA, JA et organisations partenaires contestent une indemnisation centrée sur le pylône et souhaitent valoriser l'irrigation, la diversification, la logistique et les stratégies futures des exploitations. Les modalités du PAP font également débat.",
+      "evidence_ids": [
+        "evidence_amiens1_017",
+        "evidence_amiens1_024",
+        "evidence_amiens1_034",
+        "evidence_amiens1_038"
+      ],
+      "source_ids": [
+        "source_0011"
+      ]
+    },
+    {
+      "title": "⚖️ Recours déposés contre la DUP de la ligne et recours Dosset rapporté",
+      "text": "Le TA d'Amiens documente deux requêtes du 7 août contre la DUP de la ligne, transférées le 27 août au Conseil d'État pour attribution de juridiction. La presse signale également un recours contre le poste de Dosset.",
+      "evidence_ids": [
+        "evidence_amiens1_020",
+        "evidence_amiens1_022",
+        "evidence_amiens1_025",
+        "evidence_amiens1_026",
+        "evidence_amiens_20261207_ta4120",
+        "evidence_amiens_20261207_ta4119",
+        "evidence_amiens_20261207_actu",
+        "evidence_amiens_20261207_dup"
+      ],
+      "source_ids": [
+        "source_0009",
+        "source_0010",
+        "source_0021",
+        "source_amiens1_002",
+        "source_amiens_20261207_ta4120",
+        "source_amiens_20261207_ta4119",
+        "source_amiens_20261207_actu",
+        "source_amiens_20261207_dup"
+      ]
+    },
+    {
+      "title": "🌳 Biodiversité, paysage et économie touristique",
+      "text": "Sylvain Finet critique les impacts potentiels de la traversée de la forêt d'Eu sur les espèces, le paysage, les activités touristiques et agricoles ; il conteste la suffisance des compensations.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_forest"
+      ],
+      "source_ids": [
+        "source_amiens_20261207_actu"
+      ]
+    },
+    {
+      "title": "🤝 Convergence des contestations au Bosquel",
+      "text": "Stop THT participe à une manifestation contre le projet de data center le 8 novembre. Finet relie dans son discours les infrastructures numériques et la justification du renforcement électrique.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_cp"
+      ],
+      "source_ids": [
+        "source_amiens_20261207_cp"
+      ]
     }
   ],
   "vigilance": [
@@ -134,14 +206,24 @@
     "La traversée de la forêt d’Eu cristallise l’opposition locale et municipale.",
     "Le rattachement aux besoins de l’EPR2 et des parcs éoliens renforce le sentiment d’urgence imposée.",
     "La revendication d’enfouissement doit être comparée aux contraintes techniques, environnementales, financières et calendaires.",
-    "Statut réglementaire actualisé : avis favorable de la commission d’enquête du 30 octobre 2025, puis DUP de la liaison RTE par arrêté ministériel du 8 juin 2026 (JORF du 11 juin). Les autorisations environnementales distinctes restent à vérifier. Sources : arrêté du 8 juin 2026 et rapport de la commission d’enquête.",
+    "DUP de la ligne le 8 juin, DUP des postes Dosset et Bresle le 1er juillet. Les actes sont distincts et ne remplacent pas les autorisations environnementales. Le contentieux ne vaut pas suspension automatique.",
     "Le collectif STOP THT 76-80 défend historiquement le scénario 1 et s’oppose aux scénarios 2/2’, 3, 4 et à la traversée de la forêt d’Eu. Ne pas assimiler cette position à un refus de principe de toutes les infrastructures électriques. Source : contribution du collectif.",
     "EDF/EPR2 et Enedis/Bresle sont des projets ou ouvrages distincts de la liaison RTE. Une relation de contexte ou d’interface électrique ne vaut pas maîtrise d’ouvrage commune. Sources : EDF, RTE et avis administratif du poste Bresle.",
     "Le nombre et le coût des pylônes, la localisation précise des impacts et l'horizon des travaux peuvent évoluer selon les documents : ne pas agréger les chiffres de pièces de périmètres ou de dates différents.",
     "La fiche de l'ancien « maire de Touffreville-sur-Eu » a été identifiée grâce à BANATIC comme Jérôme Massy (2026). La position de cette personne sur la ligne n'est pas démontrée.",
     "La mention d'Eiffage dans un témoignage agricole ne démontre ni la nature du marché ni une position de l'entreprise. La fiche est conservée en statut neutre à titre de mention documentée.",
-    "Les sources Actu.fr, ICI et Courrier Picard sont présentes dans le corpus fourni mais leur lecture directe n'a pas pu être confirmée. Ne pas les présenter comme consultées en ligne ; les faits essentiels ont été recoupés avec d'autres références."
+    "Les sources Actu.fr, ICI et Courrier Picard sont présentes dans le corpus fourni mais leur lecture directe n'a pas pu être confirmée. Ne pas les présenter comme consultées en ligne ; les faits essentiels ont été recoupés avec d'autres références.",
+    "Les deux requêtes contre la DUP de la ligne sont établies par les ordonnances 2604120 et 2604119. Le Conseil d'État est saisi pour attribution de juridiction, pas nécessairement pour statuer au fond. Le recours contre Dosset est rapporté mais son numéro et sa date de dépôt restent à obtenir.",
+    "Sylvain Finet appelle les riverains à refuser des autorisations de passage et d'abattage. Il envisage des actions de terrain si les recours échouent. Un refus ne prouve ni blocage juridique de la DUP ni expropriation effective ; distinguer servitude et expropriation.",
+    "RTE, syndicats et préfecture ont évoqué des barèmes et mécanismes PAP. Aucun accord individuel définitif ni attribution complète du PAP ne ressort du lot.",
+    "Un article du 9 juillet annonçait une réunion le 10 juillet ; ne pas en déduire une médiation aboutie ni des montants négociés sans compte rendu.",
+    "La période 2028–2034 figure dans les déclarations relayées en juin 2026 ; elle reste indicative et distincte des travaux réalisés et autorisations environnementales.",
+    "Les propos attribués à Claude Pichard dans la contribution STOP THT portent sur des observations d'oiseaux. Aucune opposition personnelle au projet ne peut être inférée.",
+    "GNSA et neuf autres associations sont nommés comme co-requérants avec Stop THT dans 2604120. Les quatre autres organisations historiquement citées comme soutiens ne sont pas identifiées comme requérantes dans cette ordonnance.",
+    "APROB2V, PATAT, opposants aux éoliennes et élu régional sont cités au Bosquel. Ils restent contextuels, sans position propre attribuée sur la ligne. Les Écureuils sont mentionnés comme réseau militant sans présence ou action propre établie.",
+    "La SARL du Lieu Dieu, le GFR du Lieu Dieu et la SCI Math Immo contestent la DUP ou le scénario 2 au domaine ; ne pas les confondre avec les requérants du dossier 2604120.",
+    "Le poste Dosset 400/90 kV RTE est cité dans un recours rapporté par la presse ; Bresle 90/20 kV Enedis n'est pas identifié comme objet de ce recours."
   ],
-  "source_workbook_last": "Amiens(1).xlsx",
-  "source_workbook_sha256": "69ad8738762dd10bfc46cbd25a083cc67c79ae6c26ae8ecabd42f594dadc4caa"
+  "source_workbook_last": "MAJ - Amiens - 07-12-2026.xlsx",
+  "source_workbook_sha256": "a71488c44e4a6ffe3251bfe8fbf88b1e5c95d5d00aaf465c73de526a3632f422"
 }

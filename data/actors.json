@@ -4,7 +4,7 @@
     "type": "project",
     "name": "Ligne THT Amiens – Petit-Caux",
     "short_name": "Ligne THT Amiens – Petit-Caux",
-    "description": "Projet de nouvelle ligne électrique 400 kV entre Petit-Caux et Amiens, porté par RTE.",
+    "description": "Liaison 400 kV Argœuves–Navarre, DUP ministérielle du 8 juin 2026. Deux requêtes distinctes contre cette DUP enregistrées le 7 août, transmises au Conseil d'État le 27 août pour attribution de compétence. Recours contre Dosset rapporté par la presse, sans acte de dépôt retrouvé.",
     "roles": [
       {
         "label": "Projet central"
@@ -13,7 +13,7 @@
     "categories": [
       "project"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0001",
@@ -29,7 +29,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0002",
@@ -61,7 +61,7 @@
     "categories": [
       "opposants"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0004",
@@ -141,7 +141,7 @@
     "categories": [
       "elus-opp"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0009",
@@ -317,7 +317,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0020",
@@ -333,7 +333,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0021",
@@ -349,7 +349,7 @@
     "categories": [
       "porteurs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0022",
@@ -445,7 +445,7 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-10-02"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "actor_0028",
@@ -1022,7 +1022,7 @@
     "type": "organization",
     "name": "GNSA — réseau de défense des arbres",
     "short_name": "GNSA — réseau de défense des arbres",
-    "description": "Organisation citée dans une contribution du collectif STOP THT 76-80 parmi les soutiens à sa mobilisation ; pas de prise de position indépendante sur le tracé reproduite.",
+    "description": "Le Groupe national de surveillance des arbres (GNSA), auparavant cité comme soutien, est explicitement co-requérant contre la DUP de la ligne dans la requête enregistrée le 7 août 2026 (2604120). Aucun jugement au fond ni recours distinct propre au GNSA établi.",
     "roles": [
       {
         "label": "association soutien collectif"
@@ -1031,8 +1031,8 @@
     "categories": [
       "orgs"
     ],
-    "updated_at": "2026-11-10",
-    "position_scope": "association_soutien_collectif"
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
   },
   {
     "id": "actor_amiens1_012",
@@ -1118,5 +1118,446 @@
     ],
     "updated_at": "2026-11-10",
     "position_scope": "expert_cite_sans_position"
+  },
+  {
+    "id": "actor_amiens_20261207_aves",
+    "type": "organization",
+    "name": "AVES France — Agir pour le vivant et les espèces sauvages",
+    "short_name": "AVES France — Agir pour le vivant et les espèces sauvages",
+    "description": "AVES France — Agir pour le vivant et les espèces sauvages figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_belle",
+    "type": "organization",
+    "name": "Belle Normandie environnement",
+    "short_name": "Belle Normandie environnement",
+    "description": "Belle Normandie environnement figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_amis",
+    "type": "organization",
+    "name": "Les Amis de la Terre Normandie",
+    "short_name": "Les Amis de la Terre Normandie",
+    "description": "Les Amis de la Terre Normandie figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_anb",
+    "type": "organization",
+    "name": "Association nationale pour la biodiversité (ANB)",
+    "short_name": "Association nationale pour la biodiversité (ANB)",
+    "description": "Association nationale pour la biodiversité (ANB) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_apecpy",
+    "type": "organization",
+    "name": "Association pour la protection de l’environnement de Criel et du Pays d’Yères (APECPY)",
+    "short_name": "Association pour la protection de l’environnement de Criel et du Pays d’Yères (APECPY)",
+    "description": "Association pour la protection de l’environnement de Criel et du Pays d’Yères (APECPY) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_sans_offshore",
+    "type": "organization",
+    "name": "Sans offshore à l’horizon",
+    "short_name": "Sans offshore à l’horizon",
+    "description": "Sans offshore à l’horizon figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_aspi",
+    "type": "organization",
+    "name": "Association de sauvegarde du patrimoine inchevillois (ASPI)",
+    "short_name": "Association de sauvegarde du patrimoine inchevillois (ASPI)",
+    "description": "Association de sauvegarde du patrimoine inchevillois (ASPI) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_scopa",
+    "type": "organization",
+    "name": "Association sauvegarde des côtes d’opale picarde et d’albâtre (SCOPA)",
+    "short_name": "Association sauvegarde des côtes d’opale picarde et d’albâtre (SCOPA)",
+    "description": "Association sauvegarde des côtes d’opale picarde et d’albâtre (SCOPA) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_urgences",
+    "type": "organization",
+    "name": "Urgences Patrimoine",
+    "short_name": "Urgences Patrimoine",
+    "description": "Urgences Patrimoine figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_millebosc",
+    "type": "organization",
+    "name": "Commune de Millebosc",
+    "short_name": "Commune de Millebosc",
+    "description": "La commune demande l'annulation de la DUP de la ligne comme co-requérante du dossier 2604120. Aucun détail du vote municipal ni autre action autonome établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "elus-opp"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_earl_massy",
+    "type": "organization",
+    "name": "EARL Massy",
+    "short_name": "EARL Massy",
+    "description": "EARL Massy est nommée dans la requête collective 2604120 visant l'annulation de la DUP de la ligne. Aucun grief individuel ni identité de ses dirigeants déduit de l'ordonnance.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_oree",
+    "type": "organization",
+    "name": "EARL l’Orée du bois",
+    "short_name": "EARL l’Orée du bois",
+    "description": "EARL l’Orée du bois est nommée dans la requête collective 2604120 visant l'annulation de la DUP de la ligne. Aucun grief individuel ni identité de ses dirigeants déduit de l'ordonnance.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_mc2g",
+    "type": "organization",
+    "name": "SCEA MC2G",
+    "short_name": "SCEA MC2G",
+    "description": "SCEA MC2G est nommée dans la requête collective 2604120 visant l'annulation de la DUP de la ligne. Aucun grief individuel ni identité de ses dirigeants déduit de l'ordonnance.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_sarl_lieu",
+    "type": "organization",
+    "name": "SARL du Lieu Dieu",
+    "short_name": "SARL du Lieu Dieu",
+    "description": "SARL du Lieu Dieu est requérante du dossier distinct 2604119 visant la DUP de la ligne, subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Aucun jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_gfr_lieu",
+    "type": "organization",
+    "name": "Groupement foncier rural du Lieu Dieu",
+    "short_name": "Groupement foncier rural du Lieu Dieu",
+    "description": "Groupement foncier rural du Lieu Dieu est requérante du dossier distinct 2604119 visant la DUP de la ligne, subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Aucun jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_math_immo",
+    "type": "organization",
+    "name": "SCI Math Immo",
+    "short_name": "SCI Math Immo",
+    "description": "SCI Math Immo est requérante du dossier distinct 2604119 visant la DUP de la ligne, subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Aucun jugement au fond établi.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "direct_legal_action"
+  },
+  {
+    "id": "actor_amiens_20261207_ta",
+    "type": "organization",
+    "name": "Tribunal administratif d’Amiens",
+    "short_name": "Tribunal administratif d’Amiens",
+    "description": "Enregistre les requêtes 2604120 et 2604119 le 7 août et transmet les dossiers le 27 août au Conseil d'État pour attribution de juridiction. Aucune opinion ni décision de fond sur le projet.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "role_only"
+  },
+  {
+    "id": "actor_amiens_20261207_ce",
+    "type": "organization",
+    "name": "Conseil d’État — section du contentieux",
+    "short_name": "Conseil d’État — section du contentieux",
+    "description": "Destinataire des deux dossiers par ordonnances du 27 août pour attribution de la juridiction compétente. Aucune attribution ultérieure, suspension ou décision au fond retrouvée.",
+    "roles": [
+      {
+        "label": "Acteur du dossier contentieux"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "role_only"
+  },
+  {
+    "id": "actor_amiens_20261207_aprob",
+    "type": "organization",
+    "name": "APROB2V — Association de protection du Bosquel et des villages voisins",
+    "short_name": "APROB2V — Association de protection du Bosquel et des villages voisins",
+    "description": "Organise la mobilisation contre le data center du Bosquel le 8 novembre où Stop THT est présent. Aucune prise de position propre sur la ligne démontrée.",
+    "roles": [
+      {
+        "label": "Convergence régionale ou représentation professionnelle"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "context_only"
+  },
+  {
+    "id": "actor_amiens_20261207_camille",
+    "type": "person",
+    "name": "Camille Ego",
+    "short_name": "Camille Ego",
+    "description": "Présidente d'APROB2V, annonce la poursuite de la mobilisation contre le campus du Bosquel ; pas de prise de position nominative sur la ligne.",
+    "roles": [
+      {
+        "label": "Convergence régionale ou représentation professionnelle"
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "context_only"
+  },
+  {
+    "id": "actor_amiens_20261207_frederic",
+    "type": "person",
+    "name": "Frédéric Jeanneau",
+    "short_name": "Frédéric Jeanneau",
+    "description": "Vice-président d'APROB2V, commente la participation des habitants à la manifestation contre le data center ; position sur la ligne non établie.",
+    "roles": [
+      {
+        "label": "Convergence régionale ou représentation professionnelle"
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "context_only"
+  },
+  {
+    "id": "actor_amiens_20261207_stephanie",
+    "type": "person",
+    "name": "Stéphanie Collonvillé",
+    "short_name": "Stéphanie Collonvillé",
+    "description": "Témoigne au Bosquel de la perte de son activité de traductrice liée à l'IA ; aucune opposition à la ligne déduite.",
+    "roles": [
+      {
+        "label": "Convergence régionale ou représentation professionnelle"
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "context_only"
+  },
+  {
+    "id": "actor_amiens_20261207_patat",
+    "type": "organization",
+    "name": "PATAT",
+    "short_name": "PATAT",
+    "description": "Collectif engagé contre l'extension de Boréalia, présent dans la mobilisation du Bosquel ; aucune action contre la DUP de la ligne démontrée.",
+    "roles": [
+      {
+        "label": "Convergence régionale ou représentation professionnelle"
+      }
+    ],
+    "categories": [
+      "orgs"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "context_only"
+  },
+  {
+    "id": "actor_amiens_20261207_desachy",
+    "type": "person",
+    "name": "Jean-Marie Desachy",
+    "short_name": "Jean-Marie Desachy",
+    "description": "Opposant historique aux éoliennes cité comme présent au Bosquel. Pas d'opposition propre à la ligne établie.",
+    "roles": [
+      {
+        "label": "Convergence régionale ou représentation professionnelle"
+      }
+    ],
+    "categories": [
+      "opposants"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "context_only"
+  },
+  {
+    "id": "actor_amiens_20261207_hutin",
+    "type": "person",
+    "name": "Thomas Hutin",
+    "short_name": "Thomas Hutin",
+    "description": "Conseiller régional écologiste présent au Bosquel le 8 novembre. Sa position propre sur la ligne Amiens–Petit-Caux n'est pas établie par le reportage.",
+    "roles": [
+      {
+        "label": "Convergence régionale ou représentation professionnelle"
+      }
+    ],
+    "categories": [
+      "elus-opp"
+    ],
+    "updated_at": "2026-12-07",
+    "position_scope": "context_only"
+  },
+  {
+    "id": "entity_dosset_20261207",
+    "type": "infrastructure",
+    "name": "Poste RTE de Dosset — Beauchamps",
+    "short_name": "Poste RTE de Dosset — Beauchamps",
+    "description": "Poste de transformation 400/90 kV, DUP préfectorale du 1er juillet 2026. Recours signalé par la presse, non retrouvé dans une ordonnance.",
+    "roles": [
+      {
+        "label": "Ouvrage distinct"
+      }
+    ],
+    "categories": [
+      "context"
+    ],
+    "updated_at": "2026-12-07"
   }
 ]

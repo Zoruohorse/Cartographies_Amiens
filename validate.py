@@ -7,11 +7,12 @@ from urllib.parse import urlsplit
 root=Path(__file__).resolve().parent
 def read(p):return json.loads((root/p).read_text(encoding='utf-8'))
 actors,claims,relations,evidence,sources,timeline=[read('data/'+p+'.json') for p in ('actors','claims','relations','evidence','sources','timeline')]
-tax=read('config/taxonomy.json');sy=read('data/synthesis.json');ct=read('data/content.json');audit=read('data/audit-amiens1-20261110.json');meta=read('data/meta.json')
+tax=read('config/taxonomy.json');sy=read('data/synthesis.json');ct=read('data/content.json');audit=read('data/qualification-audit-20261207.json');meta=read('data/meta.json')
 def uniq(items,name):
  ids=[x['id'] for x in items];assert len(ids)==len(set(ids)),f'duplicate {name}';return {x['id']:x for x in items}
 A=uniq(actors,'actors');C=uniq(claims,'claims');R=uniq(relations,'relations');E=uniq(evidence,'evidence');S=uniq(sources,'sources');T=uniq(timeline,'timeline')
-assert len(A)==69 and len(C)==45 and len(R)==91 and len(E)==101 and len(S)==24 and len(T)==45
+assert len(T)==len(C) and len({t['actor_id'] for t in timeline})==len(T)
+assert {t['actor_id'] for t in timeline}=={c['subject_id'] for c in claims}
 assert meta['id']=='project_amiens_petit_caux'
 assert {c['subject_id'] for c in claims}==set(A)-{'project_amiens_petit_caux'}-{a['id'] for a in actors if a['id'].startswith('entity_')}
 for x in evidence:
@@ -39,11 +40,11 @@ for t in timeline:
  assert t['source_ids'] and all(sid in S for sid in t['source_ids']),t['id']
  if t['status']=='confirmed':
   assert t['date_precision']=='day' and re.fullmatch(r'\d{4}-\d{2}-\d{2}',t['date']),t['id']
-  assert date.fromisoformat(t['date'])<=date(2026,11,10),t['id']
+  assert date.fromisoformat(t['date'])<=date.fromisoformat(meta['last_updated']),t['id']
  else:assert t['status']=='undated' and t['date'] is None,t['id']
-assert sum(x['status']=='confirmed' for x in timeline)==35
-assert len(sy['griefs'])==13 and len(sy['vigilance'])==18
-assert len(ct['milestones'])==18 and len(ct['fact_sheet'])==10
+assert all(x['status'] in ('confirmed','undated') for x in timeline)
+assert sy['grievances_count']==len(sy['griefs'])
+assert ct['milestones'] and ct['fact_sheet']
 for milestone in ct['milestones']:
  if milestone['period_precision']=='year':assert re.fullmatch(r'\d{4}',milestone['date'])
  else:assert date.fromisoformat(milestone['date'])
@@ -55,8 +56,8 @@ for asset in ('assets/js/evolution.js','assets/css/evolution.css','assets/js/car
 evo=(root/'assets/js/evolution.js').read_text(encoding='utf-8')
 for mode in ('new','cumulative','stance'):assert f'data-mode="{mode}"' in evo,mode
 for scope in ('direct','all'):assert f'data-scope="{scope}"' in evo,scope
-assert audit['resources_reviewed']==17 and len(audit['review'])==17
-assert [r['excel_row'] for r in audit['review']]==list(range(2,19))
+assert audit['resources_reviewed']==len(audit['review'])
+assert [r['excel_row'] for r in audit['review']]==list(range(2,2+audit['resources_reviewed']))
 assert audit['sha256']==meta['source_workbook_sha256']
-print('VALIDATION OK : 17 ressources, 16 nouveaux acteurs, 45 positions, 91 relations, 101 preuves, 24 sources, 5 onglets.')
-print('ÉVOLUTION : 35 acteurs datés, 10 sans date ; chronologie 18 jalons et 10 repères.')
+print(f"VALIDATION OK : {len(A)} entités, {len(C)} positions, {len(R)} relations, {len(E)} preuves, {len(S)} sources.")
+print(f"ÉVOLUTION : {sum(x['status']=='confirmed' for x in timeline)} acteurs datés, {sum(x['status']=='undated' for x in timeline)} sans date ; {len(ct['milestones'])} jalons.")

@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-07",
+  "workbook": "MAJ - Amiens - 07-12-2026.xlsx",
+  "sha256": "a71488c44e4a6ffe3251bfe8fbf88b1e5c95d5d00aaf465c73de526a3632f422",
+  "resources_reviewed": 3,
+  "review": [
+    {
+      "excel_row": 2,
+      "source_id": "source_amiens_20261207_actu",
+      "evidence_id": "evidence_amiens_20261207_actu",
+      "disposition": "nouvelle source ; texte du classeur, publication du 8 novembre corroborée par profil auteur ; collecte le 12 novembre",
+      "url": "https://actu.fr/normandie/millebosc_76438/la-justification-du-projet-est-toujours-extremement-floue-lopposition-a-la-ligne-tht-est-toujours-vive_65027632.html"
+    },
+    {
+      "excel_row": 3,
+      "source_id": "source_amiens_20261207_cp",
+      "evidence_id": "evidence_amiens_20261207_cp",
+      "disposition": "reprise Google News de la ligne 4, une seule source éditoriale ; texte plus complet conservé dans qualification",
+      "url": "https://www.courrier-picard.fr/id758020/article/2026-11-08/ia-data-center-eoliennes-ligne-haute-tension-le-bosquel-concentre-les-luttes-le"
+    },
+    {
+      "excel_row": 4,
+      "source_id": "source_amiens_20261207_cp",
+      "evidence_id": "evidence_amiens_20261207_cp",
+      "disposition": "URL éditeur retenue ; même article que ligne 3",
+      "url": "https://www.courrier-picard.fr/id758020/article/2026-11-08/ia-data-center-eoliennes-ligne-haute-tension-le-bosquel-concentre-les-luttes-le"
+    }
+  ],
+  "before": {
+    "entities": 69,
+    "claims": 45,
+    "evidence": 101,
+    "relations": 91,
+    "sources": 24,
+    "dated": 35,
+    "undated": 10,
+    "direct_dated": 27,
+    "context_dated": 8,
+    "milestones": 18,
+    "griefs": 13,
+    "vigilance": 18
+  },
+  "after": {
+    "entities": 95,
+    "claims": 70,
+    "evidence": 115,
+    "relations": 144,
+    "sources": 31,
+    "dated": 61,
+    "undated": 9,
+    "direct_dated": 46,
+    "context_dated": 15,
+    "milestones": 24,
+    "griefs": 15,
+    "vigilance": 21
+  },
+  "updatedActors": 8,
+  "newActors": [
+    {
+      "id": "actor_amiens_20261207_aves",
+      "name": "AVES France — Agir pour le vivant et les espèces sauvages",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_belle",
+      "name": "Belle Normandie environnement",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_amis",
+      "name": "Les Amis de la Terre Normandie",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_anb",
+      "name": "Association nationale pour la biodiversité (ANB)",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_apecpy",
+      "name": "Association pour la protection de l’environnement de Criel et du Pays d’Yères (APECPY)",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_sans_offshore",
+      "name": "Sans offshore à l’horizon",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_aspi",
+      "name": "Association de sauvegarde du patrimoine inchevillois (ASPI)",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_scopa",
+      "name": "Association sauvegarde des côtes d’opale picarde et d’albâtre (SCOPA)",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_urgences",
+      "name": "Urgences Patrimoine",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_millebosc",
+      "name": "Commune de Millebosc",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_earl_massy",
+      "name": "EARL Massy",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_oree",
+      "name": "EARL l’Orée du bois",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_mc2g",
+      "name": "SCEA MC2G",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_sarl_lieu",
+      "name": "SARL du Lieu Dieu",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_gfr_lieu",
+      "name": "Groupement foncier rural du Lieu Dieu",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_math_immo",
+      "name": "SCI Math Immo",
+      "scope": "direct",
+      "value": "opposed"
+    },
+    {
+      "id": "actor_amiens_20261207_ta",
+      "name": "Tribunal administratif d’Amiens",
+      "scope": "direct",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_ce",
+      "name": "Conseil d’État — section du contentieux",
+      "scope": "direct",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_aprob",
+      "name": "APROB2V — Association de protection du Bosquel et des villages voisins",
+      "scope": "context",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_camille",
+      "name": "Camille Ego",
+      "scope": "context",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_frederic",
+      "name": "Frédéric Jeanneau",
+      "scope": "context",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_stephanie",
+      "name": "Stéphanie Collonvillé",
+      "scope": "context",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_patat",
+      "name": "PATAT",
+      "scope": "context",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_desachy",
+      "name": "Jean-Marie Desachy",
+      "scope": "context",
+      "value": "unknown"
+    },
+    {
+      "id": "actor_amiens_20261207_hutin",
+      "name": "Thomas Hutin",
+      "scope": "context",
+      "value": "unknown"
+    }
+  ],
+  "complementary_sources": [
+    {
+      "source_id": "source_amiens_20261207_ta4120",
+      "evidence_id": "evidence_amiens_20261207_ta4120",
+      "title": "Ordonnance du 27 août 2026, n° 2604120",
+      "url": "https://justice.pappers.fr/decision/5d454dc3c322b17f5dc9830fa6f0b8685eb52d11",
+      "verification": "texte_integral_reproduction_juridique_consultee",
+      "summary": "Requête enregistrée le 7 août 2026 contre la DUP ministérielle du 8 juin, déposée par Stop THT 76-80, Millebosc, dix autres associations, exploitations et personnes physiques. Ordonnance du 27 août transmettant le dossier à la présidente de la section du contentieux du Conseil d’État pour attribution à la juridiction compétente ; aucun jugement au fond ni suspension prononcés par cette ordonnance. Stop THT est représentant unique des requérants."
+    },
+    {
+      "source_id": "source_amiens_20261207_ta4119",
+      "evidence_id": "evidence_amiens_20261207_ta4119",
+      "title": "Ordonnance du 27 août 2026, n° 2604119",
+      "url": "https://justice.pappers.fr/decision/abaa182e10695505aa9b70a20bb0053566bd1d9e",
+      "verification": "texte_integral_reproduction_juridique_consultee",
+      "summary": "Requête distincte enregistrée le 7 août par SARL du Lieu Dieu, GFR du Lieu Dieu et SCI Math Immo, représentés par Me Ricbourg, contre la DUP de la ligne ou subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Transmission au Conseil d'État le 27 août pour attribution de compétence ; pas de jugement au fond."
+    },
+    {
+      "source_id": "source_amiens_20261207_dup",
+      "evidence_id": "evidence_amiens_20261207_dup",
+      "title": "Déclarations d’utilité publique – postes de Dosset et de Bresle",
+      "url": "https://www.somme.gouv.fr/Actions-de-l-Etat/Environnement/Amenagement-et-expropriations/Declarations-d-utilite-publique",
+      "verification": "texte_indexe_officiel_page_ouverture_indisponible",
+      "summary": "La liste administrative indexée indique deux DUP préfectorales distinctes du 1er juillet 2026 : poste RTE Dosset 400/90 kV et poste Enedis Bresle 90/20 kV, avec mise en compatibilité du PLU de Beauchamps. Le recours contre Dosset est rapporté par Actu.fr, non contre Bresle."
+    },
+    {
+      "source_id": "source_amiens_20261207_dosset",
+      "evidence_id": "evidence_amiens_20261207_dosset",
+      "title": "Avis au public – DUP du poste de transformation électrique 400 000 / 90 000 volts de Dosset à Beauchamps",
+      "url": "https://www.proxiterritoires.fr/annonces-legales/declaration-dutilite-publique-pour-la-creation-du-poste-de-transformation-electrique-400-000-90-000-volts-de-dosset-a-beauchamps/",
+      "verification": "texte_avis_public_indexe",
+      "summary": "Avis daté du 1er juillet 2026 confirmant l'arrêté préfectoral de DUP du poste RTE Dosset 400/90 kV à Beauchamps et la mise en compatibilité du PLU. Distinct de la DUP de la ligne et du poste Enedis Bresle."
+    },
+    {
+      "source_id": "source_amiens_20261207_rte",
+      "evidence_id": "evidence_amiens_20261207_rte",
+      "title": "Obtention des déclarations d’utilité publique du projet de renforcement de l’axe électrique 400 000 volts Normandie – Hauts-de-France",
+      "url": "https://www.rte-france.com/actualites/2026-08-01-obtention-dup-normandie-hdf",
+      "verification": "texte_indexe_rte_page_ouverture_indisponible",
+      "summary": "RTE annonce le 1er août l'obtention des DUP du programme de renforcement, dont celle de la ligne et du poste Dosset. Ces actes n'équivalent pas à une autorisation environnementale ni à des travaux réalisés."
+    }
+  ],
+  "limitations": [
+    "Les lignes 3/4 sont le même Courrier Picard : URL éditoriale conservée, Google News non ajouté.",
+    "Publication Actu.fr 8 novembre corroborée par profil auteur https://muckrack.com/lucas-farcy ; collecte 12 novembre. Pages éditeurs indisponibles, textes du classeur exploités.",
+    "Deux ordonnances attestent deux requêtes contre la même DUP de la ligne ; elles ne prouvent pas le dépôt de la requête Dosset rapportée par la presse. Pas de total consolidé exhaustif ni jugement de fond retrouvé.",
+    "Nombre des riverains rapporté par la presse non reconstruit à partir des noms anonymisés ; aucun rapprochement des exploitants avec des personnes déjà nommées.",
+    "Les Amis de la Terre Normandie selon ordonnance (Actu.fr : Rouen) ; aucune double fiche.",
+    "Écureuils seulement mentionnés, non cartographiés comme participant ou opposant autonome.",
+    "Documents officiels de DUP : notice administrative et texte indexé, pas lecture PDF de l'arrêté.",
+    "Contrôles structurels JS équivalents, script Python adapté non exécuté, navigateur et déploiement non testés."
+  ]
+}

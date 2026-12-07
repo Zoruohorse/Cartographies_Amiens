@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-10",
-  "project_status": "DUP ministérielle obtenue le 8 juin 2026 pour la ligne aérienne 400 kV Argœuves–Navarre ; construction non achevée et autorisations environnementales distinctes.",
-  "project_summary": "RTE projette une liaison aérienne à deux circuits 400 kV d'environ 80 km, reliant la Normandie et les Hauts-de-France. La controverse se concentre sur la traversée de la forêt d'Eu et sur l'indemnisation agricole ; les organisations concernées ne partagent pas nécessairement le même positionnement.",
+  "last_updated": "2026-12-07",
+  "project_status": "Au 7 décembre 2026 : DUP de la ligne du 8 juin et DUP de Dosset/Bresle du 1er juillet. Deux requêtes contre la DUP de la ligne enregistrées le 7 août et transmises au Conseil d'État le 27 août pour attribution de compétence ; recours contre la DUP de Dosset rapporté par la presse, non vérifié par acte de saisine. Aucune suspension, annulation ni décision au fond retrouvée.",
+  "project_summary": "Liaison aérienne à deux circuits 400 kV d'environ 80 km. Controverse sur la forêt d'Eu, la justification énergétique et les indemnisations. Judiciarisation confirmée et convergence ponctuelle avec les oppositions aux data centers du Bosquel.",
   "milestones": [
     {
       "id": "amiens_m_001",
@@ -176,6 +176,18 @@
       ]
     },
     {
+      "id": "amiens_m_20261207_dosset",
+      "date": "2026-07-01",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "DUP préfectorales des postes de Beauchamps",
+      "details": "Dosset (RTE, 400/90 kV) et Bresle (Enedis, 90/20 kV) reçoivent des actes distincts, avec mise en compatibilité du PLU.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_dup",
+        "evidence_amiens_20261207_dosset"
+      ]
+    },
+    {
       "id": "amiens_m_016",
       "date": "2026-07-09",
       "period_precision": "day",
@@ -184,6 +196,63 @@
       "details": "La préfecture annonce une réunion portant notamment sur la compensation agricole. Aucun résultat de cette rencontre n'est démontré par le corpus.",
       "evidence_ids": [
         "evidence_amiens1_019"
+      ]
+    },
+    {
+      "id": "amiens_m_20261207_rte",
+      "date": "2026-08-01",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "RTE annonce l’obtention des DUP",
+      "details": "Communication relative au programme Normandie–Hauts-de-France ; actes distincts des autorisations environnementales.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_rte"
+      ]
+    },
+    {
+      "id": "amiens_m_20261207_filing",
+      "date": "2026-08-07",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Deux requêtes contre la DUP de la ligne",
+      "details": "Dossiers 2604120 (Stop THT, commune, associations et autres requérants) et 2604119 (trois sociétés du domaine du Lieu Dieu).",
+      "evidence_ids": [
+        "evidence_amiens_20261207_ta4120",
+        "evidence_amiens_20261207_ta4119"
+      ]
+    },
+    {
+      "id": "amiens_m_20261207_transfer",
+      "date": "2026-08-27",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Transmission des dossiers au Conseil d’État",
+      "details": "Deux ordonnances du TA d'Amiens aux fins d'attribution de compétence, sans jugement sur le fond.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_ta4120",
+        "evidence_amiens_20261207_ta4119"
+      ]
+    },
+    {
+      "id": "amiens_m_20261207_actu",
+      "date": "2026-11-08",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Presse : recours contre le poste de Dosset et stratégie de mobilisation",
+      "details": "Actu.fr rapporte un recours contre le poste en plus de celui contre la ligne ; acte de dépôt du recours Dosset non retrouvé. Mobilisation de terrain envisagée conditionnellement.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_actu"
+      ]
+    },
+    {
+      "id": "amiens_m_20261207_bosquel",
+      "date": "2026-11-08",
+      "period_precision": "day",
+      "status": "documented",
+      "title": "Convergence des mobilisations au Bosquel",
+      "details": "Environ 140 à 150 manifestants contre le data center, avec participation de Stop THT ; pas de coalition formelle prouvée.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_cp"
       ]
     },
     {
@@ -286,10 +355,13 @@
     {
       "id": "amiens_fact_009",
       "label": "Poste Beauchamps",
-      "value": "Projet Dosset et poste Bresle distincts",
-      "qualifier": "RTE et Enedis interviennent sur des ouvrages juridiquement distincts, dans un cadre d'ensemble.",
+      "value": "Dosset RTE 400/90 kV et Bresle Enedis 90/20 kV",
+      "qualifier": "Deux DUP préfectorales distinctes du 1er juillet 2026 ; seule Dosset est citée comme contestée dans la presse.",
       "evidence_ids": [
-        "evidence_amiens1_026"
+        "evidence_amiens1_026",
+        "evidence_amiens_20261207_dup",
+        "evidence_amiens_20261207_dosset",
+        "evidence_amiens_20261207_actu"
       ]
     },
     {
@@ -299,6 +371,26 @@
       "qualifier": "Présentation de RTE associée aux travaux de renforcement du réseau ; prévision de retrait et non retrait réalisé.",
       "evidence_ids": [
         "evidence_amiens1_030"
+      ]
+    },
+    {
+      "id": "amiens_fact_20261207_recours",
+      "label": "Contentieux de la ligne",
+      "value": "2604120 et 2604119 — enregistrées le 7 août 2026",
+      "qualifier": "Ordonnances du 27 août de transmission pour compétence, pas de jugement au fond ; le dossier Dosset rapporté par la presse est distinct.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_ta4120",
+        "evidence_amiens_20261207_ta4119",
+        "evidence_amiens_20261207_actu"
+      ]
+    },
+    {
+      "id": "amiens_fact_20261207_bosquel",
+      "label": "Mobilisation au Bosquel",
+      "value": "8 novembre — environ 140 à 150 participants",
+      "qualifier": "Manifestation anti-data center avec participation de Stop THT ; les participants ne sont pas tous opposants à la ligne.",
+      "evidence_ids": [
+        "evidence_amiens_20261207_cp"
       ]
     }
   ],
@@ -315,9 +407,9 @@
       "description": "Réunion annoncée mais tenue et résultat non démontrés dans le corpus."
     },
     {
-      "label": "Recours annoncés",
-      "status": "not_confirmed_filed",
-      "description": "Aucun acte de dépôt de recours par STOP THT 76-80 prouvé dans le lot."
+      "label": "Recours contre les DUP",
+      "status": "filed_line_reported_dosset",
+      "description": "Deux requêtes contre la DUP de la ligne documentées (2604120 et 2604119) ; recours Dosset rapporté par la presse, pas d'acte retrouvé. Aucun jugement de fond ni suspension établie."
     },
     {
       "label": "Indemnités individuelles",

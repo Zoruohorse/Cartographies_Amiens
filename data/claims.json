@@ -6,10 +6,14 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "STOP THT 76-80 s’oppose à la traversée de la forêt d’Eu et aux variantes les plus impactantes, défend le scénario 1 ainsi qu’une alimentation 225 kV alternative de Beauchamps. En juin 2026, son porte-parole envisage des recours futurs ; aucun recours déjà déposé n’est établi par cet extrait.",
+    "summary": "Stop THT 76-80 s’oppose au tracé forestier et défend le scénario 1. Requête contre la DUP de la ligne enregistrée le 7 août 2026 (2604120) ; le collectif représente les co-requérants. Actu.fr rapporte également un recours contre la DUP du poste Dosset, acte non retrouvé. Mobilisation de terrain envisagée en cas d'échec judiciaire.",
     "certainty": "high",
     "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_ta4120",
+      "evidence_amiens_20261207_actu",
+      "evidence_amiens_20261207_mobil",
+      "evidence_amiens_20261207_cp",
       "evidence_0001",
       "evidence_0030",
       "evidence_0051",
@@ -17,7 +21,7 @@
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0002",
@@ -43,17 +47,23 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Sylvain Finet, porte-parole de STOP THT 76-80, conteste le tracé et sa justification énergétique ; il envisage des démarches contentieuses contre d’éventuelles autorisations, sans qu’un dépôt effectif soit établi.",
+    "summary": "Sylvain Finet, président de Stop THT 76-80, conteste la justification et le bilan coûts-avantages, les atteintes à la forêt et les impacts agricoles. Il expose les démarches contentieuses du collectif et participe à la mobilisation du Bosquel le 8 novembre ; il y relie les data centers à la justification de la ligne selon son analyse. Il envisage une mobilisation de terrain si les recours échouent ; pas de recours individuel nominatif inféré.",
     "certainty": "high",
     "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_actu",
+      "evidence_amiens_20261207_energy",
+      "evidence_amiens_20261207_forest",
+      "evidence_amiens_20261207_mobil",
+      "evidence_amiens_20261207_cp",
+      "evidence_amiens_20261207_ta4120",
       "evidence_0003",
       "evidence_0031",
       "evidence_amiens1_020"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0004",
@@ -136,16 +146,17 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "opposed",
-    "summary": "Christine Rodier, maire de Millebosc, critique explicitement le passage dans la forêt d’Eu et les impacts paysagers et environnementaux qu’elle redoute ; les hectares cités sont des estimations contestées.",
+    "summary": "Christine Rodier, maire de Millebosc, critique le tracé forestier. La commune est désormais co-requérante dans la requête du 7 août contre la DUP de la ligne. Aucun recours déposé personnellement en son nom ni vote précis du conseil municipal n'est établi.",
     "certainty": "high",
     "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_ta4120",
       "evidence_0008",
       "evidence_amiens1_032"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0009",
@@ -335,10 +346,16 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "RTE porte le projet de ligne aérienne à deux circuits 400 kV, environ 80 km entre Argœuves et Navarre ; le projet a reçu une DUP par arrêté ministériel du 8 juin 2026. RTE défend le besoin de transport supplémentaire, sans que la DUP signifie mise en service ni accord de passage individuel.",
+    "summary": "RTE porte la ligne 400 kV Argœuves–Navarre et le poste Dosset 400/90 kV, avec DUP distinctes du 8 juin et du 1er juillet. RTE prévoit une saturation de l'axe à partir de 2035 et justifie le renforcement par l'évolution des flux interrégionaux. Deux requêtes contre la DUP de la ligne sont documentées ; pas de jugement au fond ni mise en service établie.",
     "certainty": "high",
     "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_dup",
+      "evidence_amiens_20261207_dosset",
+      "evidence_amiens_20261207_rte",
+      "evidence_amiens_20261207_energy",
+      "evidence_amiens_20261207_ta4120",
+      "evidence_amiens_20261207_ta4119",
       "evidence_0019",
       "evidence_0040",
       "evidence_0041",
@@ -347,7 +364,7 @@
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0020",
@@ -356,16 +373,18 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "neutral",
-    "summary": "Responsable d'ouvrages de distribution liés au secteur de Beauchamps, mais non maître d'ouvrage de la ligne principale de transport RTE.",
+    "summary": "Enedis porte le poste de distribution Bresle 90/20 kV, dont la DUP du 1er juillet 2026 est distincte de celle du poste RTE Dosset et de la ligne. Aucun recours spécifique contre Bresle identifié.",
     "certainty": "high",
     "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_dup",
+      "evidence_amiens_20261207_dosset",
       "evidence_0020",
       "evidence_0042"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0021",
@@ -374,16 +393,17 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "neutral",
-    "summary": "EDF porte le projet distinct EPR2 de Penly, dont l'insertion dans le système électrique fait partie du contexte ; aucun soutien individuel d'EDF au tracé n'est démontré ici.",
+    "summary": "EDF porte le projet distinct EPR2 de Penly. Stop THT oppose dans la presse l'horizon 2038 annoncé par EDF à 2035 qu'il attribue à RTE ; cette comparaison ne démontre ni l'absence de besoin réseau ni un soutien d'EDF au tracé.",
     "certainty": "medium",
     "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_energy",
       "evidence_0021",
       "evidence_0043"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0022",
@@ -484,16 +504,18 @@
     "claim_type": "position",
     "topic": "position_globale",
     "value": "favorable",
-    "summary": "A rendu le 30 octobre 2025 un avis favorable au projet de liaison, assorti de quatre recommandations, sans que cet avis constitue lui-même une DUP.",
+    "summary": "La commission d'enquête a rendu le 30 octobre 2025 un avis favorable avec recommandations. L'article du 8 novembre rappelle ses réserves sur les incertitudes de projection et la fragmentation des habitats ; avis consultatif, non validation juridictionnelle.",
     "certainty": "high",
     "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_actu",
+      "evidence_amiens_20261207_forest",
       "evidence_0027",
       "evidence_0049"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-03"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_0028",
@@ -706,16 +728,18 @@
     "project_id": "project_amiens_petit_caux",
     "claim_type": "position",
     "topic": "position_globale",
-    "value": "unknown",
-    "summary": "Organisation citée dans une contribution du collectif STOP THT 76-80 parmi les soutiens à sa mobilisation ; pas de prise de position indépendante sur le tracé reproduite.",
-    "certainty": "low",
-    "status": "role_documented_position_not_established",
+    "value": "opposed",
+    "summary": "Le Groupe national de surveillance des arbres (GNSA), auparavant cité comme soutien, est explicitement co-requérant contre la DUP de la ligne dans la requête enregistrée le 7 août 2026 (2604120). Aucun jugement au fond ni recours distinct propre au GNSA établi.",
+    "certainty": "high",
+    "status": "documented",
     "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120",
       "evidence_amiens1_011"
     ],
     "valid_from": null,
     "valid_to": null,
-    "updated_at": "2026-11-10"
+    "updated_at": "2026-12-07"
   },
   {
     "id": "claim_amiens1_012",
@@ -801,5 +825,452 @@
     "valid_from": null,
     "valid_to": null,
     "updated_at": "2026-11-10"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_aves",
+    "subject_id": "actor_amiens_20261207_aves",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "AVES France — Agir pour le vivant et les espèces sauvages figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_belle",
+    "subject_id": "actor_amiens_20261207_belle",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Belle Normandie environnement figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_amis",
+    "subject_id": "actor_amiens_20261207_amis",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Les Amis de la Terre Normandie figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_anb",
+    "subject_id": "actor_amiens_20261207_anb",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Association nationale pour la biodiversité (ANB) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_apecpy",
+    "subject_id": "actor_amiens_20261207_apecpy",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Association pour la protection de l’environnement de Criel et du Pays d’Yères (APECPY) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_sans_offshore",
+    "subject_id": "actor_amiens_20261207_sans_offshore",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Sans offshore à l’horizon figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_aspi",
+    "subject_id": "actor_amiens_20261207_aspi",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Association de sauvegarde du patrimoine inchevillois (ASPI) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_scopa",
+    "subject_id": "actor_amiens_20261207_scopa",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Association sauvegarde des côtes d’opale picarde et d’albâtre (SCOPA) figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_urgences",
+    "subject_id": "actor_amiens_20261207_urgences",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Urgences Patrimoine figure parmi les co-requérants demandant l'annulation de la DUP de la ligne (requête 2604120 enregistrée le 7 août). Aucun avis indépendant sur chaque variante ni jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_assocs",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_millebosc",
+    "subject_id": "actor_amiens_20261207_millebosc",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "La commune demande l'annulation de la DUP de la ligne comme co-requérante du dossier 2604120. Aucun détail du vote municipal ni autre action autonome établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_ta4120",
+      "evidence_amiens_20261207_actu"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_earl_massy",
+    "subject_id": "actor_amiens_20261207_earl_massy",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "EARL Massy est nommée dans la requête collective 2604120 visant l'annulation de la DUP de la ligne. Aucun grief individuel ni identité de ses dirigeants déduit de l'ordonnance.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_agri",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_oree",
+    "subject_id": "actor_amiens_20261207_oree",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "EARL l’Orée du bois est nommée dans la requête collective 2604120 visant l'annulation de la DUP de la ligne. Aucun grief individuel ni identité de ses dirigeants déduit de l'ordonnance.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_agri",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_mc2g",
+    "subject_id": "actor_amiens_20261207_mc2g",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "SCEA MC2G est nommée dans la requête collective 2604120 visant l'annulation de la DUP de la ligne. Aucun grief individuel ni identité de ses dirigeants déduit de l'ordonnance.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_agri",
+      "evidence_amiens_20261207_ta4120"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_sarl_lieu",
+    "subject_id": "actor_amiens_20261207_sarl_lieu",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "SARL du Lieu Dieu est requérante du dossier distinct 2604119 visant la DUP de la ligne, subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Aucun jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_ta4119"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_gfr_lieu",
+    "subject_id": "actor_amiens_20261207_gfr_lieu",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "Groupement foncier rural du Lieu Dieu est requérante du dossier distinct 2604119 visant la DUP de la ligne, subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Aucun jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_ta4119"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_math_immo",
+    "subject_id": "actor_amiens_20261207_math_immo",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "opposed",
+    "summary": "SCI Math Immo est requérante du dossier distinct 2604119 visant la DUP de la ligne, subsidiairement le scénario 2 au domaine du Lieu Dieu à Beauchamps. Aucun jugement au fond établi.",
+    "status": "documented",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_ta4119"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_ta",
+    "subject_id": "actor_amiens_20261207_ta",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Enregistre les requêtes 2604120 et 2604119 le 7 août et transmet les dossiers le 27 août au Conseil d'État pour attribution de juridiction. Aucune opinion ni décision de fond sur le projet.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_ta4120",
+      "evidence_amiens_20261207_ta4119"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_ce",
+    "subject_id": "actor_amiens_20261207_ce",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Destinataire des deux dossiers par ordonnances du 27 août pour attribution de la juridiction compétente. Aucune attribution ultérieure, suspension ou décision au fond retrouvée.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "high",
+    "evidence_ids": [
+      "evidence_amiens_20261207_ta4120",
+      "evidence_amiens_20261207_ta4119"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_aprob",
+    "subject_id": "actor_amiens_20261207_aprob",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Organise la mobilisation contre le data center du Bosquel le 8 novembre où Stop THT est présent. Aucune prise de position propre sur la ligne démontrée.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "medium",
+    "evidence_ids": [
+      "evidence_amiens_20261207_bosquel",
+      "evidence_amiens_20261207_cp"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_camille",
+    "subject_id": "actor_amiens_20261207_camille",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Présidente d'APROB2V, annonce la poursuite de la mobilisation contre le campus du Bosquel ; pas de prise de position nominative sur la ligne.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "medium",
+    "evidence_ids": [
+      "evidence_amiens_20261207_bosquel",
+      "evidence_amiens_20261207_cp"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_frederic",
+    "subject_id": "actor_amiens_20261207_frederic",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Vice-président d'APROB2V, commente la participation des habitants à la manifestation contre le data center ; position sur la ligne non établie.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "medium",
+    "evidence_ids": [
+      "evidence_amiens_20261207_bosquel",
+      "evidence_amiens_20261207_cp"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_stephanie",
+    "subject_id": "actor_amiens_20261207_stephanie",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Témoigne au Bosquel de la perte de son activité de traductrice liée à l'IA ; aucune opposition à la ligne déduite.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "medium",
+    "evidence_ids": [
+      "evidence_amiens_20261207_bosquel",
+      "evidence_amiens_20261207_cp"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_patat",
+    "subject_id": "actor_amiens_20261207_patat",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Collectif engagé contre l'extension de Boréalia, présent dans la mobilisation du Bosquel ; aucune action contre la DUP de la ligne démontrée.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "medium",
+    "evidence_ids": [
+      "evidence_amiens_20261207_bosquel",
+      "evidence_amiens_20261207_cp"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_desachy",
+    "subject_id": "actor_amiens_20261207_desachy",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Opposant historique aux éoliennes cité comme présent au Bosquel. Pas d'opposition propre à la ligne établie.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "medium",
+    "evidence_ids": [
+      "evidence_amiens_20261207_bosquel",
+      "evidence_amiens_20261207_cp"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
+  },
+  {
+    "id": "claim_actor_amiens_20261207_hutin",
+    "subject_id": "actor_amiens_20261207_hutin",
+    "project_id": "project_amiens_petit_caux",
+    "claim_type": "position",
+    "topic": "position_globale",
+    "value": "unknown",
+    "summary": "Conseiller régional écologiste présent au Bosquel le 8 novembre. Sa position propre sur la ligne Amiens–Petit-Caux n'est pas établie par le reportage.",
+    "status": "role_documented_no_project_stance",
+    "certainty": "medium",
+    "evidence_ids": [
+      "evidence_amiens_20261207_bosquel",
+      "evidence_amiens_20261207_cp"
+    ],
+    "valid_from": null,
+    "valid_to": null,
+    "updated_at": "2026-12-07"
   }
 ]
